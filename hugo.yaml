@@ -31,7 +31,7 @@ languages:
         params:
             sidebar:
                 subtitle:
-                  元チームラボ所属
+                  東大院生
 
 minify:
     disableXML: true
